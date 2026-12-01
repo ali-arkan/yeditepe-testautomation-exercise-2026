@@ -60,6 +60,7 @@ npm run report        # open the HTML report of the last run
 
 ## Helpful links
 
+- [Demo project from the seminar: a worked example with unit, API and UI tests](https://github.com/ali-arkan/yeditepe-testautomation-demo-2026)
 - [Playwright: writing tests](https://playwright.dev/docs/writing-tests)
 - [Playwright: locators](https://playwright.dev/docs/locators)
 - [Playwright: assertions](https://playwright.dev/docs/test-assertions)
